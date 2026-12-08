@@ -1,5 +1,32 @@
 [
-  { "employee_id": "E001", "employee_name": "Rama" },
-  { "employee_id": "E002", "employee_name": "Dani" },
-  { "employee_id": "E003", "employee_name": "Siuuu" }
+  {
+    "nomor": "SPB-001",
+    "pelanggan": "Pelanggan Contoh 1",
+    "pembuat": "Admin",
+    "tipe": "Speedboat Penumpang 12 m",
+    "panjang": 12.0,
+    "jumlah": 2,
+    "material": "Kayu + Fiberglass",
+    "deadline": "2026-12-20",
+    "catatan": "Penguat rangka haluan",
+    "prioritas": "Reguler",
+    "setujuDP": true,
+    "stageIndex": 0,
+    "sample": true
+  },
+  {
+    "nomor": "SPB-002",
+    "pelanggan": "Pelanggan Contoh 2",
+    "pembuat": "Admin",
+    "tipe": "Speedboat Penumpang 12 m",
+    "panjang": 12.0,
+    "jumlah": 1,
+    "material": "Kayu + Fiberglass",
+    "deadline": "2026-12-28",
+    "catatan": "Papan dak dan dudukan bangku",
+    "prioritas": "Dahulukan",
+    "setujuDP": true,
+    "stageIndex": 3,
+    "sample": true
+  }
 ]
