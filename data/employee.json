@@ -1,0 +1,14 @@
+[
+  {
+    "employee_id": "SAMPLE-001",
+    "employee_name": "Contoh Pegawai 1"
+  },
+  {
+    "employee_id": "SAMPLE-002",
+    "employee_name": "Contoh Pegawai 2"
+  },
+  {
+    "employee_id": "SAMPLE-003",
+    "employee_name": "Contoh Pegawai 3"
+  }
+]
