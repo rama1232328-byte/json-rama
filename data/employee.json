@@ -1,14 +1,14 @@
 [
   {
-    "employee_id": "SAMPLE-001",
-    "employee_name": "Contoh Pegawai 1"
+    "employee_id": "001",
+    "employee_name": "Rama"
   },
   {
-    "employee_id": "SAMPLE-002",
-    "employee_name": "Contoh Pegawai 2"
+    "employee_id": "002",
+    "employee_name": "dani"
   },
   {
-    "employee_id": "SAMPLE-003",
-    "employee_name": "Contoh Pegawai 3"
+    "employee_id": "003",
+    "employee_name": "Nana"
   }
 ]
